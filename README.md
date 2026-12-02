@@ -38,6 +38,8 @@ Every installable plugin is its own directory with a `plugin.json` manifest. Ran
 | [Dujella–Peral E2 · C4 Rank 6](families/dujella_peral_joint_2026_e2/) | 0.1.0 | New inequivalent rank-6 C4 family from the joint quadratic base-change construction (2026). |
 | [Dujella-Peral Z/4 Rank 6](families/dujella_peral_z4_rank6/) | 0.1.1 | Published Z/4 family with exact generic rank 6 and six reconstructed generators. |
 | [Hill · C4 Rank ≥6 · S3 Genus-One Base](families/hill_c4_s3_genus1_rank6/) | 0.1.0 | Infinite C4 family with a verified rank-at-least-6 lower bound over a positive-rank genus-one base. |
+| **ℤ/5ℤ** | | |
+| [Dujella–Peral C5 Rank 4](families/dujella_peral_c5_rank4/) | 0.1.0 | Two degree-8 rational families with C5 torsion and exact generic rank four; the genus-one rank-at-least-five construction is documented separately. |
 | **ℤ/6ℤ** | | |
 | [Jaswal C6 Generic Rank 4](families/jaswal_c6_rank4/) | 0.1.0 | Jaswal's rational C6 family of exact generic rank 4. |
 | [Dujella-Peral-Tadic Z/6 Rank 3 Families](families/dujella_peral_tadic_z6_rank3/) | 0.1.0 | Six explicit Z/6 rank-3 variants from the definitive 2016 treatment. |
